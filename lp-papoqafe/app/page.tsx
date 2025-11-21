@@ -8,22 +8,30 @@ export default function QafezinhoLandingPage() {
       <header className="w-full max-w-3xl text-center mb-12">
         <h1 className="text-4xl font-bold text-gray-800 mb-4">☕ QAfezinho – Bate-papo sobre Qualidade de Software</h1>
         <p className="text-lg text-gray-600">
-          Um encontro leve e descontraído para falar sobre QA, carreira, testes, automação e troca de experiências.
+          Um encontro leve para falar sobre Qualidade de Software
+          Aprenda, conecte-se e evolua com conversas rápidas, objetivas e acolhedoras sobre QA.
+        </p>
+        <br></br>
+        <h2 className="text-2xl font-semibold text-gray-800 mb-4">Sobre o Projeto</h2>
+        <p className="text-lg text-gray-600">
+          O QAfezinho nasceu para tornar o aprendizado em Qualidade de Software mais simples 
+          e humano. Aqui, falamos de testes, ferramentas, carreira e boas práticas em um formato descontraído, direto ao ponto
         </p>
       </header>
 
       {/* CTA principal */}
       <section className="w-full max-w-xl bg-white shadow-lg rounded-2xl p-8 mb-12 text-center">
-        <h2 className="text-2xl font-semibold text-gray-800 mb-4">Cadastre-se para participar</h2>
+        <h2 className="text-2xl font-semibold text-gray-800 mb-4">Quero participar</h2>
         <p className="text-gray-600 mb-6">
           {/* Quer participar do próximo QAfezinho? Deixe seu interesse no formulário abaixo. */}
         </p>
 
         <Link
-          href="https://seu-link-do-formulario.com"
+          href="https://docs.google.com/forms/d/e/1FAIpQLSfzR8-bo1BuDWDOrSQq-JNngXZhtHlR1cRJHgY46RAmVXKl4g/viewform?usp=publish-editor"
           className="inline-block bg-blue-600 text-white px-6 py-3 rounded-xl text-lg font-semibold hover:bg-blue-700 transition-all"
+          target="_blank"
         >
-          Preencher formulário de interesse
+          Formulário de cadastro
         </Link>
       </section>
 
@@ -39,24 +47,6 @@ export default function QafezinhoLandingPage() {
               target="_blank"
             >
               Questionário 1 – Técnico de QA
-            </Link>
-          </li>
-
-          <li>
-            <Link
-              href="https://link-questionario-2.com"
-              className="block bg-gray-100 hover:bg-gray-200 p-4 rounded-xl text-gray-800 font-medium transition-all"
-            >
-              Questionário 2 – Ferramentas de Teste em construção
-            </Link>
-          </li>
-
-          <li>
-            <Link
-              href="https://link-questionario-3.com"
-              className="block bg-gray-100 hover:bg-gray-200 p-4 rounded-xl text-gray-800 font-medium transition-all"
-            >
-              Questionário 3 – Perfil Profissional em construção
             </Link>
           </li>
         </ul>
